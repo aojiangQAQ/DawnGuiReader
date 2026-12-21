@@ -12,7 +12,7 @@
 ![Fabric](https://img.shields.io/badge/Fabric-0.19.2-blue)
 ![Cloth Config](https://img.shields.io/badge/Cloth_Config-required-orange)
 ![Version](https://img.shields.io/badge/version-1.3.0-6f42c1)
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > DawnGuiReader is a client-side Minecraft Fabric accessibility mod for blind and low-vision players. It reads container items, hotbar items, targeted blocks, and GUI text aloud using system TTS on Windows, macOS, and Linux.
 
@@ -121,7 +121,7 @@ Issues and pull requests are welcome. For Minecraft version compatibility change
 
 ## License and credits
 
-DawnGuiReader is licensed under the [MIT License](LICENSE).
+DawnGuiReader is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
 
 - Team: Dawn Team (曙光团队)
 - Creator: Aojiang (鳌江)

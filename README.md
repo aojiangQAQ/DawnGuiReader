@@ -12,7 +12,7 @@
 ![Fabric](https://img.shields.io/badge/Fabric-0.19.2-blue)
 ![Cloth Config](https://img.shields.io/badge/Cloth_Config-required-orange)
 ![Version](https://img.shields.io/badge/version-1.3.0-6f42c1)
-![License](https://img.shields.io/badge/license-MIT-blue)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 > DawnGuiReader 是一个面向盲人及低视力玩家的 Minecraft Fabric 客户端无障碍模组。它可以朗读容器物品、快捷栏物品、准星所指方块和 GUI 文本，并通过系统 TTS 在 Windows、macOS 和 Linux 上工作。
 
@@ -121,7 +121,7 @@ cd DawnGuiReader
 
 ## 许可与作者
 
-DawnGuiReader 使用 [MIT License](LICENSE)。
+DawnGuiReader 使用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。
 
 - 制作团队：曙光（Dawn）团队
 - 制作人：鳌江
